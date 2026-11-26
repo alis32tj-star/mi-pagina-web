@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Artículos de Oficina</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="script.js">
+</head>
+<body>
+
+<header>
+
+    <div class="navbar">
+
+        <div class="logo">
+
+            <img src="logotienda.png"
+                 alt="Logo">
+
+            <div class="logo-texto">
+
+                <h1>OFFICE STORE</h1>
+
+                <p>Material Escolar y de Oficina</p>
+
+            </div>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#inicio">Inicio</a></li>
+
+                <li><a href="#productos">Productos</a></li>
+
+                <li><a href="#carrito">Carrito</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- INICIO -->
+
+<section id="inicio" class="hero">
+
+    <h2>
+        Bienvenido a OFFICE STORE
+    </h2>
+
+    <p>
+        Encuentra los mejores artículos escolares
+        y de oficina.
+    </p>
+
+</section>
+
+<!-- FILTROS -->
+
+<section class="filtros">
+
+    <input
+        type="text"
+        id="buscador"
+        placeholder="🔍 Buscar producto...">
+
+    <select id="filtroCategoria">
+
+        <option value="todos">
+            Todas las categorías
+        </option>
+
+        <option value="oficina">
+            Material de Oficina
+        </option>
+
+        <option value="escolar">
+            Material Escolar
+        </option>
+
+    </select>
+
+</section>
+
+<!-- NOSOTROS -->
+
+<section id="nosotros">
+
+    <h2>
+        ¿Quiénes Somos?
+    </h2>
+
+    <p>
+
+        Somos una tienda especializada en la venta
+        de artículos escolares y de oficina para
+        estudiantes, docentes, negocios y empresas.
+
+    </p>
+
+</section>
+
+<!-- PRODUCTOS -->
+
+<section id="productos">
+
+    <h2>
+        Catálogo de Productos
+    </h2>
+
+    <div id="catalogo"
+         class="catalogo">
+
+    </div>
+
+</section>
+
+<!-- CARRITO -->
+
+<section id="carrito">
+
+    <h2>
+
+        🛒 Carrito
+
+        (<span id="contador">0</span>)
+
+    </h2>
+
+    <ul id="lista-carrito">
+
+    </ul>
+
+    <h3 id="total">
+
+        Total: Bs. 0
+
+    </h3>
+
+    <button id="vaciarCarrito">
+
+        Vaciar Carrito
+
+    </button>
+
+</section>
+
+<!-- PROMOCIONES -->
+
+<section id="promociones">
+
+    <h2>
+
+        🎉 Promociones
+
+    </h2>
+
+    <p>
+
+        ✅ 10% de descuento en compras
+        mayores a Bs.100
+
+    </p>
+
+    <p>
+
+        ✅ Cuadernos al 2x1 cada viernes
+
+    </p>
+
+</section>
+
+<!-- HORARIO -->
+
+<section id="horario">
+
+    <h2>
+
+        Horario de Atención
+
+    </h2>
+
+    <p>
+
+        Lunes a Viernes
+        08:00 - 18:00
+
+    </p>
+
+    <p>
+
+        Sábado
+        08:00 - 13:00
+
+    </p>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto">
+
+    <h2>
+
+        Realizar Pedido
+
+    </h2>
+
+    <form
+    action="https://formsubmit.co/alis32tj@gmail.com"
+    method="POST">
+
+        <input
+               type="text"
+               name="nombre"
+               placeholder="Nombre Completo"
+               required>
+
+        <input
+               type="tel"
+               name="celular"
+               placeholder="Celular"
+               required>
+
+        <input
+               type="email"
+               name="correo"
+               placeholder="Correo Electrónico"
+               required>
+
+        <input
+               type="text"
+               name="direccion"
+               placeholder="Dirección"
+               required>
+
+        <textarea
+                  name="pedido"
+                  rows="5"
+                  placeholder="Escriba aquí su pedido..."
+                  required>
+        </textarea>
+
+        <!-- CALIFICACIÓN -->
+
+        <div class="calificacion">
+
+            <h3>
+                Califique Nuestro Servicio
+            </h3>
+
+            <div class="estrellas">
+
+                <span class="estrella"
+                      data-value="1">★</span>
+
+                <span class="estrella"
+                      data-value="2">★</span>
+
+                <span class="estrella"
+                      data-value="3">★</span>
+
+                <span class="estrella"
+                      data-value="4">★</span>
+
+                <span class="estrella"
+                      data-value="5">★</span>
+
+            </div>
+
+            <input
+                   type="hidden"
+                   name="calificacion"
+                   id="calificacion"
+                   value="5">
+
+        </div>
+
+        <!-- OPINIÓN -->
+
+        <textarea
+                  name="opinion"
+                  rows="4"
+                  placeholder="Escriba su opinión o sugerencia...">
+        </textarea>
+
+        <button type="submit">
+
+            Enviar Pedido
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+
+        OFFICE STORE
+
+    </h3>
+
+    <p>
+
+        📧 alis32tj@gmail.com
+
+    </p>
+
+    <p>
+
+        📍 Av. Juan José Torres Nº 782
+
+    </p>
+
+    <p>
+
+        © 2026 Todos los derechos reservados
+
+    </p>
+
+</footer>
+
+<!-- BOTÓN MODO OSCURO -->
+
+<button id="modoOscuro">
+
+    🌙
+
+</button>
+
+<!-- MODAL PRODUCTO -->
+
+<div id="modal"
+     class="modal">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar">
+
+            &times;
+
+        </span>
+
+        <img id="modal-img">
+
+        <div class="modal-info">
+
+            <h2 id="modal-nombre"></h2>
+
+            <p id="modal-precio"></p>
+
+            <p id="modal-marca"></p>
+
+            <p id="modal-tamano"></p>
+
+            <p id="modal-color"></p>
+
+            <p id="modal-stock"></p>
+
+            <p id="modal-disponibilidad"></p>
+
+            <p id="modal-descripcion"></p>
+
+            <button id="btnAgregarModal">
+
+                Agregar al carrito
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
